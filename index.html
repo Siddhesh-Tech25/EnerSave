@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EnerSave - Clean Energy for a Brighter Future</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <header class="site-header">
+      <div class="container header-container">
+        <div class="logo">
+          <a href="index.html" class="logo-link">
+            <span class="logo-text">EnerSave</span>
+          </a>
+        </div>
+
+        <nav class="main-nav">
+          <a href="index.html" class="active">Home</a>
+          <a href="about.html">About</a>
+          <a href="Features.html">Features</a>
+          <a href="track-energy.html">Track Energy</a>
+          <a href="save-energy-tips.html">Save Energy Tips</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="login.html">Login/Sign Up</a>
+          <a href="#contact" class="btn btn-contact">Contact</a>
+        </div>
+
+        <button id="menu-button" class="menu-toggle">
+          <svg id="menu-icon" class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="close-icon" class="icon hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="mobile-menu hidden">
+        <nav class="mobile-nav-links">
+          <a href="index.html" class="active">Home</a>
+          <a href="about.html">About</a>
+          <a href="Features.html">Features</a>
+          <a href="track-energy.html">Track Energy</a>
+          <a href="save-energy-tips.html">Save Energy Tips</a>
+          <a href="login.html">Login/Sign Up</a>
+          <a href="#contact" class="btn btn-contact-mobile">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+     
+      <section class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-bg-shape-1"></div>
+            <div class="hero-bg-shape-2"></div>
+          <div class="hero-content">
+            <h1 class="hero-title">
+              Join us in the drive for <span class="highlight">clean energy</span>
+            </h1>
+            <p class="hero-subtitle">
+              We are an organization that educates and empowers communities to adopt sustainable energy solutions for a healthier planet.
+            </p>
+            <div class="hero-cta">
+              <a href="#" class="btn btn-primary">
+                <span>Learn More</span>
+                <!-- <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M5 12H19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg> -->
+              </a>
+            </div>
+          </div>
+  
+          <div class="hero-image-grid">
+            <div class="hero-icon-1">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17 8C17 10.2091 15.2091 12 13 12C10.7909 12 9 10.2091 9 8C9 5.79086 10.7909 4 13 4C15.2091 4 17 5.79086 17 8Z" /><path d="M13 12C14.1046 12 15 12.8954 15 14C15 15.1046 14.1046 16 13 16C11.8954 16 11 15.1046 11 14C11 12.8954 11.8954 12 13 12Z" /><path d="M13 16C14.6569 16 16 17.3431 16 19C16 20.6569 14.6569 22 13 22C11.3431 22 10 20.6569 10 19C10 17.3431 11.3431 16 13 16Z" /><path d="M13 12C11.8954 12 11 11.1046 11 10C11 8.89543 11.8954 8 13 8C14.1046 8 15 8.89543 15 10C15 11.1046 14.1046 12 13 12Z" /></svg>
+            </div>
+            <div class="hero-icon-2">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 017.072 0l-.707.707M12 21v-1m-6.364-1.636l.707-.707" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3a9 9 0 015.657 15.343A9 9 0 0112 21a9 9 0 01-5.657-2.657A9 9 0 0112 3z" /></svg>
+            </div>
+              
+            <div class="grid-layout">
+                <div class="grid-item-1">
+                    <img src="https://media.licdn.com/dms/image/v2/D4D12AQF9-D5j8sdMsw/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1684748307930?e=2147483647&v=beta&t=0bq1V2xG6b8pcQzxeHD-T6zvHo0zudosX4yuSkgZBT8" alt="Solar Panels" class="grid-image"/>
+                    <div class="grid-item-overlay"></div>
+                    <h3 class="grid-item-title">Share with us your results</h3>
+                </div>
+                <div class="grid-item-2">
+                    <div class="card-support">
+                        <h3 class="card-title">Support</h3>
+                        <p class="card-subtitle">Charity</p>
+                        <p class="card-text">Donate and help the transition to clean energy</p>
+                        <svg class="icon arrow-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12H19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="card-day">
+                        <h3 class="card-title">International Energy Day</h3>
+                        <svg class="icon arrow-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12H19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    
+      <section class="stats-section">
+        <div class="container stats-container">
+          <div class="stats-cards">
+            <div class="stats-bg-shape"></div>
+            <div class="stat-card">
+              <h3 class="stat-title">+1.2GW generated</h3>
+              <p class="stat-text">
+                Over 1.2 gigawatts of clean energy generated last year with the help of our community projects.
+              </p>
+            </div>
+            <div class="stat-card">
+              <h3 class="stat-title">15 educational programs</h3>
+              <p class="stat-text">
+                were launched and developed by our specialists to educate young people about renewable energy.
+              </p>
+            </div>
+          </div>
+          <div class="stats-content">
+            <p class="stats-intro">
+              EnerSave has carried out many successful projects for renewable energy adoption and biodiversity conservation. Our focus aligns with SDG Goal 7 (Affordable and Clean Energy) and Goal 12 (Responsible Consumption).
+            </p>
+            <h2 class="stats-heading">
+              We strive to protect nature for future generations.
+            </h2>
+            <div class="stats-actions">
+              <a href="#" class="btn btn-secondary">About Us</a>
+              <a href="#" class="link-arrow">
+                <span>View Campaigns</span>
+                <span>&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    
+      <section class="projects-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Our Projects</span>
+            <h2 class="section-title">
+              We hold various events, campaigns and raise funds for projects to <span class="highlight">preserve the environment</span>
+            </h2>
+          </div>
+  
+          <div class="projects-grid">
+            <div class="project-card">
+              <div class="project-content">
+                <h3 class="project-title">Community Solar Farms</h3>
+                <p class="project-description">Our team is actively working to bring solar power to local communities, reducing reliance on fossil fuels.</p>
+              </div>
+              <div class="project-image-container">
+                <img src="https://www.sol-ark.com/wp-content/uploads/2025/07/community_solar_farm.jpeg" alt="Community Solar Farms" class="project-image"/>
+              </div>
+              <a href="#" class="project-link">
+                <span>Read More</span>
+                <div class="arrow-circle"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12H19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              </a>
+            </div>
+
+            <div class="project-card project-card-accent">
+              <div class="project-content">
+                <h3 class="project-title">Wind Turbine Initiatives</h3>
+                <p class="project-description">We champion wind energy projects that provide clean, reliable power and create local jobs.</p>
+              </div>
+               <div class="project-image-container">
+                <img src="wind2.png" alt="Community Solar Farms" class="project-image"/>
+              </div>
+              <a href="#" class="project-link">
+                <span>Read More</span>
+                <div class="arrow-circle"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12H19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              </a>
+            </div>
+            
+            <div class="project-card project-card-accent">
+              <div class="project-content">
+                <h3 class="project-title">Become a Volunteer</h3>
+                <p class="project-description">Join our team of passionate volunteers and make a direct impact in your community and for the planet.</p>
+              </div>
+              <div class="project-image-container">
+                <img src="electricity.jpg" alt="Community Solar Farms" class="project-image"/>
+              </div>
+              <a href="#" class="project-link">
+                <span>Read More</span>
+                <div class="arrow-circle"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12H19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <section class="involvement-section">
+        <div class="container">
+          <div class="involvement-banner">
+              <img src="https://picsum.photos/seed/leaves/150/150" alt="Sage leaves" class="involvement-banner-img"/>
+              <h2 class="involvement-banner-text">
+                  ENER<span></span>SAVE
+              </h2>
+          </div>
+  
+          <div class="involvement-content">
+              <div class="involvement-header">
+                  <h3 class="involvement-title">
+                      Get Involved 
+                      <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12H19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </h3>
+                  <p class="involvement-subtitle">
+                      Information on the various ways you can contribute to a cleaner future with EnerSave.
+                  </p>
+              </div>
+  
+              <div class="involvement-links">
+                  <a href="#" class="involvement-link">
+                    <div>
+                      <h4 class="involvement-link-title">Switch to LED Lighting</h4>
+                    </div>
+                    <div class="arrow-circle-slanted"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12H19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                  </a>
+                  <a href="#" class="involvement-link involvement-link-accent">
+                      <div>
+                        <h4 class="involvement-link-title">Share Information</h4>
+                        <p class="involvement-link-desc">Help us spread the word about clean energy by sharing our news and posts on social media.</p>
+                      </div>
+                      <div class="arrow-circle-slanted"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12H19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                    </a>
+                  <a href="#" class="involvement-link">
+                    <div>
+                      <h4 class="involvement-link-title">Unplug Your Electronics</h4>
+                    </div>
+                    <div class="arrow-circle-slanted"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12H19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                  </a>
+                  <a href="#" class="involvement-link">
+                    <div>
+                      <h4 class="involvement-link-title">Participate in Campaigns</h4>
+                    </div>
+                    <div class="arrow-circle-slanted"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12H19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                  </a>
+              </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+    
+    <footer class="site-footer">
+      <div class="marquee">
+        <div class="marquee-content">
+          <span class="marquee-text">EnerSave - Clean Energy For All</span>
+          <span class="marquee-text">EnerSave - Clean Energy For All</span>
+          <span class="marquee-text">EnerSave - Clean Energy For All</span>
+          <span class="marquee-text">EnerSave - Clean Energy For All</span>
+          <span class="marquee-text">EnerSave - Clean Energy For All</span>
+          <span class="marquee-text">EnerSave - Clean Energy For All</span>
+          <span class="marquee-text">EnerSave - Clean Energy For All</span>
+          <span class="marquee-text">EnerSave - Clean Energy For All</span>
+          <span class="marquee-text">EnerSave - Clean Energy For All</span>
+          <span class="marquee-text">EnerSave - Clean Energy For All</span>
+          <span class="marquee-text">EnerSave - Clean Energy For All</span>
+          <span class="marquee-text">EnerSave - Clean Energy For All</span>
+          <span class="marquee-text">EnerSave - Clean Energy For All</span>
+          <span class="marquee-text">EnerSave - Clean Energy For All</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2025</span> EnerSave. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

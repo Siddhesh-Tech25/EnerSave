@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features - EnerSave</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="features.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo-link">
+                <div class="logo-icon">
+                    <i data-lucide="leaf" class="icon-leaf"></i>
+                </div>
+                <span class="logo-text">EnerSave</span>
+            </a>
+
+            <nav class="desktop-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="Features.html" class="active">Features</a>
+                <a href="track-energy.html">Track Energy</a>
+                <a href="save-energy-tips.html">Save Energy Tips</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="login.html" class="btn-text">Login/Sign Up</a>
+                <a href="#contact" class="btn-primary-dark">Contact</a>
+            </div>
+
+            <button class="mobile-menu-btn" id="menuToggle">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <nav class="mobile-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="Features.html" class="active">Features</a>
+                <a href="track-energy.html">Track Energy</a>
+                <a href="save-energy-tips.html">Save Energy Tips</a>
+                <div class="divider"></div>
+                <a href="login.html" class="btn-text">Login/Sign Up</a>
+                <a href="#contact" class="btn-primary-dark full-width">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="features-hero">
+            <div class="container">
+                <div class="hero-wrapper">
+                    <div class="hero-badge"><i data-lucide="zap" size="16"></i> Powerful Tools</div>
+                    <h1 class="hero-title">Everything you need to <br><span class="gradient-text">master your energy</span></h1>
+                    <p class="hero-subtitle">From real-time analytics to smart automation suggestions, EnerSave provides a comprehensive suite of tools to help you live sustainably.</p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary">Get Started Free</button>
+                        <button class="btn-secondary">View Demo</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature 1: Analytics Dashboard -->
+        <section class="feature-section dashboard-section">
+            <div class="container">
+                <div class="feature-header text-center">
+                    <h2 class="section-title">Analytics Dashboard</h2>
+                    <p class="section-desc">Visualize your impact with our state-of-the-art dashboard.</p>
+                </div>
+                
+                <!-- CSS Mockup of Dashboard -->
+                <div class="dashboard-mockup-container">
+                    <div class="browser-frame">
+                        <div class="browser-header">
+                            <div class="dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="address-bar">enersave.app/dashboard</div>
+                        </div>
+                        <div class="dashboard-interface">
+                            <div class="sidebar">
+                                <div class="sidebar-item active"></div>
+                                <div class="sidebar-item"></div>
+                                <div class="sidebar-item"></div>
+                                <div class="sidebar-item"></div>
+                            </div>
+                            <div class="main-view">
+                                <div class="top-stats">
+                                    <div class="stat-box">
+                                        <span class="label">Energy Saved</span>
+                                        <span class="value">1,240 kWh</span>
+                                    </div>
+                                    <div class="stat-box">
+                                        <span class="label">Carbon Offset</span>
+                                        <span class="value">0.8 Tons</span>
+                                    </div>
+                                    <div class="stat-box highlight">
+                                        <span class="label">Cost Savings</span>
+                                        <span class="value">$342.50</span>
+                                    </div>
+                                </div>
+                                <div class="chart-area">
+                                    <div class="chart-header">Monthly Usage</div>
+                                    <div class="chart-bars">
+                                        <div class="bar" style="height: 40%"></div>
+                                        <div class="bar" style="height: 60%"></div>
+                                        <div class="bar" style="height: 45%"></div>
+                                        <div class="bar" style="height: 80%"></div>
+                                        <div class="bar" style="height: 55%"></div>
+                                        <div class="bar active" style="height: 30%"></div>
+                                        <div class="bar" style="height: 40%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature 2: Energy Tracking -->
+        <section class="feature-section tracking-section">
+            <div class="container">
+                <div class="split-layout">
+                    <div class="text-content">
+                        <div class="icon-box primary">
+                            <i data-lucide="activity"></i>
+                        </div>
+                        <h2 class="section-title">Real-time Energy Tracking</h2>
+                        <p class="section-desc">Monitor your consumption as it happens. Identify peak usage hours and phantom power drains instantly.</p>
+                        <ul class="feature-list">
+                            <li><i data-lucide="check-circle-2"></i> Live kilowatt-hour monitoring</li>
+                            <li><i data-lucide="check-circle-2"></i> Historical usage data export</li>
+                            <li><i data-lucide="check-circle-2"></i> Smart meter integration</li>
+                        </ul>
+                    </div>
+                    <div class="visual-content">
+                        <!-- Abstract Tracking Visual -->
+                        <div class="tracking-card">
+                            <div class="live-indicator">
+                                <span class="pulse"></span> Live Usage
+                            </div>
+                            <div class="meter-readout">4.2 kW</div>
+                            <div class="wave-container">
+                                <div class="wave wave1"></div>
+                                <div class="wave wave2"></div>
+                                <div class="wave wave3"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature 3: Smart Tips -->
+        <section class="feature-section tips-section bg-main">
+            <div class="container">
+                <div class="feature-header text-center">
+                    <h2 class="section-title">Smart Tips & Automation</h2>
+                    <p class="section-desc">AI-powered suggestions tailored to your home's unique profile.</p>
+                </div>
+
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i data-lucide="thermometer"></i>
+                        </div>
+                        <h3>Smart Climate</h3>
+                        <p>Adjust thermostat by 2°C during peak hours to save up to 15% on heating costs.</p>
+                        <a href="#" class="tip-link">Enable Automation</a>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i data-lucide="lightbulb"></i>
+                        </div>
+                        <h3>Lighting Optimizer</h3>
+                        <p>Suggestions to switch specific rooms to motion-sensor dimming based on occupancy.</p>
+                        <a href="#" class="tip-link">View Devices</a>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i data-lucide="clock"></i>
+                        </div>
+                        <h3>Load Shifting</h3>
+                        <p>Schedule high-energy appliances like washers for off-peak hours automatically.</p>
+                        <a href="#" class="tip-link">Set Schedule</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature 4: Renewable Connections -->
+        <section class="feature-section connections-section">
+            <div class="container">
+                <div class="split-layout reverse">
+                    <div class="text-content">
+                        <div class="icon-box accent">
+                            <i data-lucide="network"></i>
+                        </div>
+                        <h2 class="section-title">Renewable Connections</h2>
+                        <p class="section-desc">Connect directly with local solar farms and wind energy providers. Join a grid of like-minded sustainability advocates.</p>
+                        <ul class="feature-list">
+                            <li><i data-lucide="check-circle-2"></i> Community solar subscription management</li>
+                            <li><i data-lucide="check-circle-2"></i> Peer-to-peer energy trading (Beta)</li>
+                            <li><i data-lucide="check-circle-2"></i> Local provider marketplace</li>
+                        </ul>
+                    </div>
+                    <div class="visual-content">
+                        <!-- Network Visual -->
+                        <div class="network-grid">
+                            <div class="node center-node">
+                                <i data-lucide="home"></i>
+                            </div>
+                            <div class="node solar-node p1">
+                                <i data-lucide="sun"></i>
+                            </div>
+                            <div class="node wind-node p2">
+                                <i data-lucide="wind"></i>
+                            </div>
+                            <div class="node user-node p3">
+                                <i data-lucide="user"></i>
+                            </div>
+                            <div class="node user-node p4">
+                                <i data-lucide="user"></i>
+                            </div>
+                            <!-- Connecting lines handled in CSS via pseudo elements or separate divs if needed, keeping simple for now -->
+                            <div class="connection-line l1"></div>
+                            <div class="connection-line l2"></div>
+                            <div class="connection-line l3"></div>
+                            <div class="connection-line l4"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="marquee-wrapper">
+            <div class="marquee-track">
+                <span>EnerSave • Features</span>
+                <span>EnerSave • Features</span>
+                <span>EnerSave • Features</span>
+                <span>EnerSave • Features</span>
+                <span>EnerSave • Features</span>
+                <span>EnerSave • Features</span>
+                <span>EnerSave • Features</span>
+                <span>EnerSave • Features</span>
+                <span>EnerSave • Features</span>
+                <span>EnerSave • Features</span>
+                <span>EnerSave • Features</span>
+                <span>EnerSave • Features</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="year"></span> EnerSave. All Rights Reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Settings</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="features.js"></script>
+</body>
+</html>

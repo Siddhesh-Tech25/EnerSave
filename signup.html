@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - EnerSave</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="auth.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <div class="auth-container">
+        <!-- Left Side: Visual (Swapped for variety, or keep right for consistency. Let's keep Visual on Right for consistency across Auth pages) -->
+        
+        <!-- Form Section -->
+        <div class="auth-form-section fade-in">
+            <header class="auth-header">
+                <a href="index.html" class="logo-link">
+                    <div class="logo-icon">
+                        <i data-lucide="leaf" class="icon-leaf"></i>
+                    </div>
+                    <span class="logo-text">EnerSave</span>
+                </a>
+
+                <nav class="auth-nav">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="Features.html">Features</a>
+                    <a href="track-energy.html">Track Energy</a>
+                    <a href="save-energy-tips.html">Save Energy Tips</a>
+                    <a href="login.html">Login/Sign Up</a>
+                </nav>
+            </header>
+
+            <div class="form-wrapper">
+                <div class="text-content">
+                    <h1>Create an account</h1>
+                    <p class="subtitle">Join the community driving the green revolution.</p>
+                </div>
+
+                <form id="signupForm" class="auth-form">
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <div class="input-wrapper">
+                            <i data-lucide="user" class="input-icon"></i>
+                            <input type="text" id="fullname" placeholder="Enter your name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <div class="input-wrapper">
+                            <i data-lucide="mail" class="input-icon"></i>
+                            <input type="email" id="email" placeholder="Enter your email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <div class="input-wrapper">
+                            <i data-lucide="lock" class="input-icon"></i>
+                            <input type="password" id="password" placeholder="Create a password" required>
+                            <button type="button" class="toggle-password" aria-label="Toggle password visibility">
+                                <i data-lucide="eye"></i>
+                            </button>
+                        </div>
+                        <p class="input-hint">Must be at least 8 characters</p>
+                    </div>
+
+                    <div class="form-actions">
+                        <label class="checkbox-container">
+                            <input type="checkbox" required>
+                            <span class="checkmark"></span>
+                            I agree to the <a href="#" class="text-link">Terms</a> and <a href="#" class="text-link">Privacy Policy</a>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn-primary-full">
+                        <span>Create Account</span>
+                        <i data-lucide="arrow-right"></i>
+                    </button>
+
+                    <div class="divider">
+                        <span>Or sign up with</span>
+                    </div>
+
+                    <div class="social-buttons">
+                        <button type="button" class="btn-social">
+                            <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="Google" class="social-icon">
+                            Google
+                        </button>
+                        <button type="button" class="btn-social">
+                            <img src="https://www.svgrepo.com/show/475647/apple-color.svg" alt="Apple" class="social-icon">
+                            Apple
+                        </button>
+                    </div>
+                </form>
+
+                <p class="auth-footer">
+                    Already have an account? <a href="login.html">Sign in</a>
+                </p>
+            </div>
+        </div>
+
+        <!-- Right Side: Visual -->
+        <div class="auth-visual-section">
+            <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=2070&auto=format&fit=crop">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-solar-panels-1293-large.mp4" type="video/mp4">
+            </video>
+            <div class="visual-overlay">
+                <div class="quote-card fade-in delay-1">
+                    <div class="quote-icon">
+                        <i data-lucide="zap"></i>
+                    </div>
+                    <p class="quote-text">"I never realized how much energy I was wasting until I joined EnerSave. Tracking my usage has been eye-opening."</p>
+                    <div class="quote-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User">
+                        <div>
+                            <strong>David Chen</strong>
+                            <span>Eco Enthusiast</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Save Energy Tips - EnerSave</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="save-energy-tips.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo-link">
+                <div class="logo-icon">
+                    <i data-lucide="leaf" class="icon-leaf"></i>
+                </div>
+                <span class="logo-text">EnerSave</span>
+            </a>
+
+            <nav class="desktop-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="Features.html">Features</a>
+                <a href="track-energy.html">Track Energy</a>
+                <a href="save-energy-tips.html" class="active">Save Energy Tips</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="login.html" class="btn-text">Login/Sign Up</a>
+                <a href="#contact" class="btn-primary-dark">Contact</a>
+            </div>
+
+            <button class="mobile-menu-btn" id="menuToggle">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <nav class="mobile-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="Features.html">Features</a>
+                <a href="track-energy.html">Track Energy</a>
+                <a href="save-energy-tips.html" class="active">Save Energy Tips</a>
+                <div class="divider"></div>
+                <a href="login.html" class="btn-text">Login/Sign Up</a>
+                <a href="#contact" class="btn-primary-dark full-width">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Video Hero Section -->
+        <section class="tips-hero">
+            <div class="video-background">
+                <!-- Using a high-quality nature/energy related video placeholder -->
+                <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=2070&auto=format&fit=crop">
+                    <source src="https://assets.mixkit.co/videos/preview/mixkit-sun-over-hills-1183-large.mp4" type="video/mp4">
+                </video>
+                <div class="video-overlay"></div>
+            </div>
+            
+            <div class="container hero-content text-center">
+                <span class="badge-glass fade-in">Smart Habits, Big Savings</span>
+                <h1 class="hero-title fade-in delay-1">
+                    Small changes make a <br> <span class="gradient-text">massive impact.</span>
+                </h1>
+                <p class="hero-subtitle fade-in delay-2">
+                    Explore our library of energy-saving tips. Build your personalized plan to reduce costs and help the planet.
+                </p>
+                
+                <!-- Search & Filter Interface -->
+                <div class="filter-interface fade-in delay-3">
+                    <div class="search-wrapper">
+                        <i data-lucide="search"></i>
+                        <input type="text" id="tipSearch" placeholder="Search tips (e.g., 'heating', 'insulation')...">
+                    </div>
+                    <div class="category-pills" id="categoryFilters">
+                        <button class="pill active" data-category="all">All</button>
+                        <button class="pill" data-category="heating">Heating & Cooling</button>
+                        <button class="pill" data-category="appliances">Appliances</button>
+                        <button class="pill" data-category="water">Water</button>
+                        <button class="pill" data-category="lighting">Lighting</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tips Grid Section -->
+        <section class="tips-section">
+            <div class="container">
+                <div class="tips-header">
+                    <h2 class="section-title">Latest Recommendations</h2>
+                    <div class="sort-dropdown">
+                        <span>Sort by:</span>
+                        <select id="sortSelect">
+                            <option value="savings">Highest Savings</option>
+                            <option value="difficulty">Difficulty (Low to High)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="tips-grid" id="tipsGrid">
+                    <!-- Tip Card 1 -->
+                    <div class="tip-card fade-in" data-category="heating" data-savings="150" data-difficulty="medium">
+                        <div class="tip-image">
+                            <img src="https://images.unsplash.com/photo-1616530940355-351fabd9524b?q=80&w=1935&auto=format&fit=crop" alt="Thermostat">
+                            <span class="difficulty-badge medium">Medium</span>
+                        </div>
+                        <div class="tip-content">
+                            <div class="tip-meta">
+                                <span class="category-tag"><i data-lucide="thermometer"></i> Heating</span>
+                                <span class="savings-tag">Save ~$150/yr</span>
+                            </div>
+                            <h3>Program Your Thermostat</h3>
+                            <p>Lower your thermostat by 7-10°F for 8 hours a day from its normal setting to save as much as 10% a year.</p>
+                            <button class="btn-add-plan" onclick="togglePlan(this, 150)">
+                                <span class="default-text"><i data-lucide="plus-circle"></i> Add to Plan</span>
+                                <span class="active-text"><i data-lucide="check-circle"></i> Added</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Tip Card 2 -->
+                    <div class="tip-card fade-in" data-category="water" data-savings="40" data-difficulty="easy">
+                        <div class="tip-image">
+                            <img src="https://images.unsplash.com/photo-1563396983906-b3795482a59a?q=80&w=2072&auto=format&fit=crop" alt="Shower">
+                            <span class="difficulty-badge easy">Easy</span>
+                        </div>
+                        <div class="tip-content">
+                            <div class="tip-meta">
+                                <span class="category-tag"><i data-lucide="droplets"></i> Water</span>
+                                <span class="savings-tag">Save ~$40/yr</span>
+                            </div>
+                            <h3>Cold Water Wash</h3>
+                            <p>Switching to cold water for laundry saves 90% of the energy used by the washing machine.</p>
+                            <button class="btn-add-plan" onclick="togglePlan(this, 40)">
+                                <span class="default-text"><i data-lucide="plus-circle"></i> Add to Plan</span>
+                                <span class="active-text"><i data-lucide="check-circle"></i> Added</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Tip Card 3 -->
+                    <div class="tip-card fade-in" data-category="lighting" data-savings="75" data-difficulty="easy">
+                        <div class="tip-image">
+                            <img src="https://images.unsplash.com/photo-1506377550980-bc82966e1740?q=80&w=2070&auto=format&fit=crop" alt="LED Bulb">
+                            <span class="difficulty-badge easy">Easy</span>
+                        </div>
+                        <div class="tip-content">
+                            <div class="tip-meta">
+                                <span class="category-tag"><i data-lucide="lightbulb"></i> Lighting</span>
+                                <span class="savings-tag">Save ~$75/yr</span>
+                            </div>
+                            <h3>Switch to LEDs</h3>
+                            <p>LED bulbs use at least 75% less energy, and last 25 times longer, than incandescent lighting.</p>
+                            <button class="btn-add-plan" onclick="togglePlan(this, 75)">
+                                <span class="default-text"><i data-lucide="plus-circle"></i> Add to Plan</span>
+                                <span class="active-text"><i data-lucide="check-circle"></i> Added</span>
+                            </button>
+                        </div>
+                    </div>
+
+                     <!-- Tip Card 4 -->
+                     <div class="tip-card fade-in" data-category="appliances" data-savings="30" data-difficulty="easy">
+                        <div class="tip-image">
+                            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=2070&auto=format&fit=crop" alt="Computer">
+                            <span class="difficulty-badge easy">Easy</span>
+                        </div>
+                        <div class="tip-content">
+                            <div class="tip-meta">
+                                <span class="category-tag"><i data-lucide="tv"></i> Appliances</span>
+                                <span class="savings-tag">Save ~$30/yr</span>
+                            </div>
+                            <h3>Power Down Electronics</h3>
+                            <p>Plug electronics into a smart power strip to cut off "phantom load" electricity when devices are idle.</p>
+                            <button class="btn-add-plan" onclick="togglePlan(this, 30)">
+                                <span class="default-text"><i data-lucide="plus-circle"></i> Add to Plan</span>
+                                <span class="active-text"><i data-lucide="check-circle"></i> Added</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Tip Card 5 -->
+                    <div class="tip-card fade-in" data-category="heating" data-savings="200" data-difficulty="hard">
+                        <div class="tip-image">
+                            <img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?q=80&w=1968&auto=format&fit=crop" alt="Insulation">
+                            <span class="difficulty-badge hard">Hard</span>
+                        </div>
+                        <div class="tip-content">
+                            <div class="tip-meta">
+                                <span class="category-tag"><i data-lucide="home"></i> Heating</span>
+                                <span class="savings-tag">Save ~$200/yr</span>
+                            </div>
+                            <h3>Seal and Insulate</h3>
+                            <p>Sealing air leaks around windows and doors and adding insulation can save 15% on heating and cooling costs.</p>
+                            <button class="btn-add-plan" onclick="togglePlan(this, 200)">
+                                <span class="default-text"><i data-lucide="plus-circle"></i> Add to Plan</span>
+                                <span class="active-text"><i data-lucide="check-circle"></i> Added</span>
+                            </button>
+                        </div>
+                    </div>
+
+                     <!-- Tip Card 6 -->
+                     <div class="tip-card fade-in" data-category="appliances" data-savings="50" data-difficulty="medium">
+                        <div class="tip-image">
+                            <img src="https://images.unsplash.com/photo-1585846416120-3a7354ed7d65?q=80&w=1935&auto=format&fit=crop" alt="Fridge">
+                            <span class="difficulty-badge medium">Medium</span>
+                        </div>
+                        <div class="tip-content">
+                            <div class="tip-meta">
+                                <span class="category-tag"><i data-lucide="snowflake"></i> Appliances</span>
+                                <span class="savings-tag">Save ~$50/yr</span>
+                            </div>
+                            <h3>Clean Fridge Coils</h3>
+                            <p>Dusty coils make your fridge work harder. Cleaning them twice a year improves efficiency by up to 30%.</p>
+                            <button class="btn-add-plan" onclick="togglePlan(this, 50)">
+                                <span class="default-text"><i data-lucide="plus-circle"></i> Add to Plan</span>
+                                <span class="active-text"><i data-lucide="check-circle"></i> Added</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visual Break Section -->
+        <section class="visual-break">
+            <div class="container">
+                <div class="info-banner fade-in">
+                    <div class="info-text">
+                        <h2>Did You Know?</h2>
+                        <p>If every American home replaced just one light bulb with an ENERGY STAR rating, we would save enough energy to light 3 million homes for a year.</p>
+                        <button class="btn-white-outline">Learn More Facts</button>
+                    </div>
+                    <div class="info-visual">
+                        <i data-lucide="globe" class="giant-icon"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <h2 class="section-title text-center">Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item fade-in">
+                        <div class="faq-question">
+                            <h4>Does unplugging appliances really help?</h4>
+                            <i data-lucide="chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! Many devices draw power even when turned off. This "vampire power" can account for up to 10% of your monthly electricity bill.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item fade-in">
+                        <div class="faq-question">
+                            <h4>Are solar panels worth the investment?</h4>
+                            <i data-lucide="chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Generally, yes. While the upfront cost is high, solar panels can pay for themselves in 7-10 years and provide free energy for decades after that.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item fade-in">
+                        <div class="faq-question">
+                            <h4>What is the best temperature for my AC?</h4>
+                            <i data-lucide="chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>The Department of Energy recommends 78°F (26°C) when you are home and setting it higher when you are away to maximize savings.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item fade-in">
+                        <div class="faq-question">
+                            <h4>How can I check my home's energy efficiency?</h4>
+                            <i data-lucide="chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>You can hire a professional for a home energy audit, or use our "Track Energy" tool to analyze your consumption patterns against local averages.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sticky Savings Bar (Hidden initially) -->
+        <div class="savings-bar" id="savingsBar">
+            <div class="container savings-inner">
+                <div class="savings-info">
+                    <div class="savings-icon-box">
+                        <i data-lucide="piggy-bank"></i>
+                    </div>
+                    <div>
+                        <span class="savings-label">Potential Annual Savings</span>
+                        <strong class="savings-amount" id="totalSavings">$0</strong>
+                    </div>
+                </div>
+                <div class="savings-actions">
+                    <span class="items-count" id="itemsCount">0 items selected</span>
+                    <button class="btn-primary">Save My Plan</button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="marquee-wrapper">
+            <div class="marquee-track">
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="year"></span> EnerSave. All Rights Reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Settings</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="save-energy-tips.js"></script>
+</body>
+</html>

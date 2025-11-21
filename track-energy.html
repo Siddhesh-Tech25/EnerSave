@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Energy - EnerSave</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="track-energy.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo-link">
+                <div class="logo-icon">
+                    <i data-lucide="leaf" class="icon-leaf"></i>
+                </div>
+                <span class="logo-text">EnerSave</span>
+            </a>
+
+            <nav class="desktop-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="Features.html">Features</a>
+                <a href="track-energy.html" class="active">Track Energy</a>
+                <a href="save-energy-tips.html">Save Energy Tips</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="login.html" class="btn-text">Login/Sign Up</a>
+                <a href="#contact" class="btn-primary-dark">Contact</a>
+            </div>
+
+            <button class="mobile-menu-btn" id="menuToggle">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <nav class="mobile-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="Features.html">Features</a>
+                <a href="track-energy.html" class="active">Track Energy</a>
+                <a href="save-energy-tips.html">Save Energy Tips</a>
+                <div class="divider"></div>
+                <a href="login.html" class="btn-text">Login/Sign Up</a>
+                <a href="#contact" class="btn-primary-dark full-width">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="track-hero">
+            <div class="container">
+                <div class="track-hero-content">
+                    <div class="badge-soft">
+                        <i data-lucide="activity"></i> Live Monitoring Active
+                    </div>
+                    <h1 class="hero-title">Master Your <span class="gradient-text">Consumption</span></h1>
+                    <p class="hero-subtitle">Real-time data insights to help you reduce waste, save money, and lower your carbon footprint.</p>
+                </div>
+            </div>
+            <div class="hero-bg-glow"></div>
+        </section>
+
+        <!-- Main Dashboard -->
+        <section class="dashboard-container">
+            <div class="container">
+                <div class="dashboard-grid">
+                    
+                    <!-- Live Gauge Card -->
+                    <div class="dash-card live-usage-card">
+                        <div class="card-header">
+                            <h3>Current Load</h3>
+                            <div class="live-indicator">
+                                <span class="dot"></span> Live
+                            </div>
+                        </div>
+                        <div class="gauge-wrapper">
+                            <div class="gauge-bg"></div>
+                            <div class="gauge-fill" id="gaugeFill"></div>
+                            <div class="gauge-center">
+                                <span class="usage-value" id="usageValue">2.4</span>
+                                <span class="usage-unit">kW</span>
+                            </div>
+                        </div>
+                        <div class="usage-stats">
+                            <div class="stat-row">
+                                <span>Peak today:</span>
+                                <strong>4.8 kW</strong>
+                            </div>
+                            <div class="stat-row">
+                                <span>Avg today:</span>
+                                <strong>1.9 kW</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Consumption Chart Card -->
+                    <div class="dash-card chart-card">
+                        <div class="card-header">
+                            <h3>Weekly Consumption</h3>
+                            <div class="tab-switch">
+                                <button class="active">Week</button>
+                                <button>Month</button>
+                            </div>
+                        </div>
+                        <div class="bar-chart">
+                            <div class="chart-col">
+                                <div class="bar" style="--height: 40%">
+                                    <div class="tooltip">12 kWh</div>
+                                </div>
+                                <span class="day">Mon</span>
+                            </div>
+                            <div class="chart-col">
+                                <div class="bar" style="--height: 55%">
+                                    <div class="tooltip">16 kWh</div>
+                                </div>
+                                <span class="day">Tue</span>
+                            </div>
+                            <div class="chart-col">
+                                <div class="bar" style="--height: 35%">
+                                    <div class="tooltip">10 kWh</div>
+                                </div>
+                                <span class="day">Wed</span>
+                            </div>
+                            <div class="chart-col">
+                                <div class="bar" style="--height: 70%">
+                                    <div class="tooltip">22 kWh</div>
+                                </div>
+                                <span class="day">Thu</span>
+                            </div>
+                            <div class="chart-col">
+                                <div class="bar" style="--height: 45%">
+                                    <div class="tooltip">14 kWh</div>
+                                </div>
+                                <span class="day">Fri</span>
+                            </div>
+                            <div class="chart-col">
+                                <div class="bar" style="--height: 60%">
+                                    <div class="tooltip">18 kWh</div>
+                                </div>
+                                <span class="day">Sat</span>
+                            </div>
+                            <div class="chart-col">
+                                <div class="bar highlight" style="--height: 25%">
+                                    <div class="tooltip">8 kWh</div>
+                                </div>
+                                <span class="day">Sun</span>
+                            </div>
+                        </div>
+                        <div class="chart-footer">
+                            <p><i data-lucide="trending-down"></i> <strong>12% lower</strong> than last week</p>
+                        </div>
+                    </div>
+
+                    <!-- Calculator Card -->
+                    <div class="dash-card calculator-card">
+                        <div class="card-header">
+                            <h3>Bill Estimator</h3>
+                            <i data-lucide="calculator" class="text-accent"></i>
+                        </div>
+                        <div class="calc-form">
+                            <div class="input-group">
+                                <label>Current Reading (kWh)</label>
+                                <input type="number" id="currentReading" value="1450">
+                            </div>
+                            <div class="input-group">
+                                <label>Rate ($/kWh)</label>
+                                <input type="number" id="rate" value="0.15" step="0.01">
+                            </div>
+                            <div class="divider-dashed"></div>
+                            <div class="calc-result">
+                                <span>Estimated Cost</span>
+                                <strong id="totalCost">$217.50</strong>
+                            </div>
+                            <button class="btn-primary-full">View Detailed Breakdown</button>
+                        </div>
+                    </div>
+
+                    <!-- Connected Devices -->
+                    <div class="dash-card devices-card">
+                        <div class="card-header">
+                            <h3>Smart Devices</h3>
+                            <span class="badge-gray">3 Active</span>
+                        </div>
+                        <div class="device-list">
+                            <div class="device-item active">
+                                <div class="device-icon bg-blue">
+                                    <i data-lucide="snowflake"></i>
+                                </div>
+                                <div class="device-info">
+                                    <h4>AC Unit (Main)</h4>
+                                    <p>1.2 kWh • ON</p>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" checked>
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                            <div class="device-item active">
+                                <div class="device-icon bg-yellow">
+                                    <i data-lucide="lightbulb"></i>
+                                </div>
+                                <div class="device-info">
+                                    <h4>Living Room Lights</h4>
+                                    <p>0.1 kWh • ON</p>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" checked>
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                            <div class="device-item">
+                                <div class="device-icon bg-gray">
+                                    <i data-lucide="tv"></i>
+                                </div>
+                                <div class="device-info">
+                                    <h4>Smart TV</h4>
+                                    <p>Standby • OFF</p>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                        </div>
+                        <button class="btn-link">
+                            <i data-lucide="plus"></i> Add Device
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Connect Section -->
+        <section class="connect-setup">
+            <div class="container">
+                <div class="setup-card">
+                    <div class="setup-content">
+                        <h2>Connect your Smart Meter</h2>
+                        <p>Unlock the full potential of EnerSave by linking your utility provider's smart meter. Get precise readings and automated savings tips.</p>
+                        <div class="setup-steps">
+                            <div class="step">
+                                <div class="step-num">1</div>
+                                <span>Select Provider</span>
+                            </div>
+                            <div class="step-line"></div>
+                            <div class="step">
+                                <div class="step-num">2</div>
+                                <span>Auth Login</span>
+                            </div>
+                            <div class="step-line"></div>
+                            <div class="step">
+                                <div class="step-num">3</div>
+                                <span>Sync Data</span>
+                            </div>
+                        </div>
+                        <button class="btn-white">Start Setup</button>
+                    </div>
+                    <div class="setup-image">
+                        <img src="https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?q=80&w=2070&auto=format&fit=crop" alt="Smart Meter App">
+                        <div class="setup-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="marquee-wrapper">
+            <div class="marquee-track">
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+                <span>EnerSave • Clean Energy For All</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="year"></span> EnerSave. All Rights Reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Settings</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="track-energy.js"></script>
+</body>
+</html>
